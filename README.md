@@ -1,79 +1,82 @@
-## Systems profile
+# 👋 Hi, I'm Sammy Njuguna
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sammyn7m-bit">
-    <img src="https://www.gitskins.com/api/section/hero?username=sammyn7m-bit&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291101752%3Fv%3D4" alt="Sammy Njuguna GitHub profile hero" />
+    <img src="https://www.gitskins.com/api/section/hero?username=sammyn7m-bit&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291101752%3Fv%3D4" width="100%" alt="Sammy Njuguna GitHub profile" />
   </a>
 </p>
 
-**Sammy Njuguna** · Python & Django Backend Developer
+<h2 align="center">Python & Django Backend Developer | Aspiring Software Engineer</h2>
 
-Building secure APIs, data-driven applications, and practical backend systems.
+<p align="center">
+  Building secure APIs, data-driven applications, and practical backend systems.
+</p>
 
-## Runtime notes
+## 👨‍💻 About Me
 
-<pre><code>IDENTITY    = Python & Django Backend Developer
+<pre>
+IDENTITY    = Python & Django Backend Developer
 FOCUS       = Backend Engineering
 STACK       = Python / Django / DRF / SQL
 INTERESTS   = API Security / Database Design / Testing
-STATUS      = Aspiring Software Engineer</code></pre>
+GOAL        = Building reliable software systems
+</pre>
 
 I enjoy solving real-world engineering problems — from authentication and access control to inventory management and financial applications — with clean, tested code.
 
-## Service toolkit
-
-<p><code>sammyn7m-bit@github:~$ toolbox --list</code></p>
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=sammyn7m-bit&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291101752%3Fv%3D4" alt="Sammy Njuguna technology stack" />
+  <img src="https://www.gitskins.com/api/section/stack?username=sammyn7m-bit&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291101752%3Fv%3D4" width="100%" alt="Technology stack" />
 </p>
 
-**Languages & Core**
+### Languages & Core
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img height="40" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img height="40" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img height="40" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img height="40" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
-**Backend & APIs**
+### Backend & APIs
 
 <p>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django_REST-ff1709?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img height="40" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img height="40" src="https://img.shields.io/badge/Django_REST-ff1709?style=for-the-badge&logo=django&logoColor=white" />
+  <img height="40" src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
 </p>
 
-**Databases, Testing & Tools**
+### Databases & Developer Tools
 
 <p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+  <img height="40" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img height="40" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img height="40" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img height="40" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img height="40" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img height="40" src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
 </p>
 
-## System signals
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sammyn7m-bit&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub statistics" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sammyn7m-bit&theme=dark&hide_border=true" alt="GitHub contribution streak" />
+  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=sammyn7m-bit&show_icons=true&theme=dark&hide_border=false&count_private=true&include_all_commits=true" alt="GitHub statistics" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sammyn7m-bit&layout=compact&theme=dark&hide_border=true" alt="Most used programming languages" />
+  <img width="100%" src="https://streak-stats.demolab.com?user=sammyn7m-bit&theme=dark&hide_border=false" alt="GitHub contribution streak" />
 </p>
 
-## Reliable work
+<p align="center">
+  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sammyn7m-bit&layout=compact&theme=dark&hide_border=false" alt="Most used programming languages" />
+</p>
+
+## 🚀 Featured Projects
 
 ### 01. Secure Auth API
-[Repository](https://github.com/sammyn7m-bit/secure-auth-api)
+
+[![Secure Auth API](https://img.shields.io/badge/GitHub-Secure_Auth_API-181717?style=for-the-badge&logo=github)](https://github.com/sammyn7m-bit/secure-auth-api)
 
 A Django-based authentication API focused on secure identity management and access control.
 
@@ -83,7 +86,8 @@ A Django-based authentication API focused on secure identity management and acce
 - Session management and rate limiting
 
 ### 02. Expense Tracker API
-[Repository](https://github.com/sammyn7m-bit/expense-tracker-drf-api)
+
+[![Expense Tracker API](https://img.shields.io/badge/GitHub-Expense_Tracker_API-181717?style=for-the-badge&logo=github)](https://github.com/sammyn7m-bit/expense-tracker-drf-api)
 
 A Django REST Framework API for managing personal expenses.
 
@@ -92,7 +96,9 @@ A Django REST Framework API for managing personal expenses.
 - Structured expense management
 
 ### 03. Inventory & Sales Management System
-[Repository](https://github.com/sammyn7m-bit/django-inventory-sales-system) · [Live Demo](https://django-inventory-sales-system.onrender.com/products/1/)
+
+[![Inventory System](https://img.shields.io/badge/GitHub-Inventory_&_Sales-181717?style=for-the-badge&logo=github)](https://github.com/sammyn7m-bit/django-inventory-sales-system)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://django-inventory-sales-system.onrender.com/products/1/)
 
 A Django application for managing products, suppliers, customers, sales, and stock movements.
 
@@ -102,7 +108,8 @@ A Django application for managing products, suppliers, customers, sales, and sto
 - Database-backed workflows
 
 ### 04. Python Library Management System
-[Repository](https://github.com/sammyn7m-bit/library-system-python)
+
+[![Library System](https://img.shields.io/badge/GitHub-Library_System-181717?style=for-the-badge&logo=github)](https://github.com/sammyn7m-bit/library-system-python)
 
 A Python OOP project demonstrating structured application design.
 
@@ -111,11 +118,13 @@ A Python OOP project demonstrating structured application design.
 - CSV data import
 - Automated testing
 
+## 📈 Contribution Activity
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=sammyn7m-bit&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291101752%3Fv%3D4" alt="Sammy Njuguna GitHub contribution heatmap" />
+  <img width="100%" src="https://www.gitskins.com/api/section/heatmap?username=sammyn7m-bit&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291101752%3Fv%3D4" alt="GitHub contribution heatmap" />
 </p>
 
-## Engineering interests
+## 🎯 Current Engineering Interests
 
 - Backend architecture and API design
 - Authentication and application security
@@ -123,24 +132,20 @@ A Python OOP project demonstrating structured application design.
 - Automated testing and code quality
 - Scalable, maintainable software systems
 
-## Open a channel
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=sammyn7m-bit&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291101752%3Fv%3D4" alt="Sammy Njuguna social links visual" />
-</p>
+## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://github.com/sammyn7m-bit">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img height="45" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/sammy-njuguna">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img height="45" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://sammyn7m-bit.github.io/sammy-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" />
+    <img height="45" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" />
   </a>
   <a href="mailto:sammy.njuguna.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img height="45" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
@@ -149,5 +154,5 @@ A Python OOP project demonstrating structured application design.
 </p>
 
 <p align="center">
-  <sub>Sammy Njuguna · Building, learning, and engineering better backend systems.</sub>
+  <sub>Building, learning, and engineering better backend systems.</sub>
 </p>

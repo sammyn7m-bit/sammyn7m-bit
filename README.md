@@ -1,13 +1,52 @@
+## Systems profile
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sammy-njuguna) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sammy.njuguna.dev@gmail.com) 
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sammyn7m-bit"><img src="https://www.gitskins.com/api/section/hero?username=sammyn7m-bit&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291101752%3Fv%3D4" alt="sammyn7m-bit hero visual" /></a>
+</p>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sammyn7m-bit &theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=sammyn7m-bit &theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=sammyn7m-bit &theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Sammy Njuguna** · Frontend or full-stack engineer
 
----
-[![](https://komarev.com/ghpvc/?username=sammyn7m-bit &icon=0&color=0)](https://visitcount.itsvg.in)
+## Runtime notes
+
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = remote
+PUBLIC_REPOS = 12
+COMMUNITY   = 1 followers</code></pre>
+
+Python &amp; Django Backend Developer | Aspiring Software Engineer
+
+## Service toolkit
+
+<p><code>sammyn7m-bit@github:~$ toolbox --list</code></p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=sammyn7m-bit&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291101752%3Fv%3D4" alt="sammyn7m-bit stack visual" />
+</p>
+
+## System signals
+
+<table>
+<tr><td align="center"><b>12</b><br/><sub>repos</sub></td><td align="center"><b>3</b><br/><sub>stars</sub></td><td align="center"><b>141</b><br/><sub>contributions</sub></td></tr>
+</table>
+
+## Reliable work
+
+- [secure-auth-api](https://github.com/sammyn7m-bit/secure-auth-api) — Python · 1 stars
+- [expense-tracker-drf-api](https://github.com/sammyn7m-bit/expense-tracker-drf-api) — Python · 1 stars
+- [django-inventory-sales-system](https://github.com/sammyn7m-bit/django-inventory-sales-system) — HTML · 1 stars
+- [library-system-python](https://github.com/sammyn7m-bit/library-system-python) — Python · 0 stars
+- [django-price-tracker](https://github.com/sammyn7m-bit/django-price-tracker) — Python · 0 stars
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sammyn7m-bit&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291101752%3Fv%3D4" alt="sammyn7m-bit heatmap visual" />
+</p>
+
+## Open a channel
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=sammyn7m-bit&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291101752%3Fv%3D4" alt="sammyn7m-bit social visual" />
+</p>
+
+<a href="https://github.com/sammyn7m-bit">GitHub</a>
+
+<p align="center"><sub>Sammy Njuguna · Backend profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sammyn7m-bit">GitSkins</a></sub></p>

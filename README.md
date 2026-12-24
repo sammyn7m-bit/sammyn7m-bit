@@ -98,7 +98,7 @@ A Django REST Framework API for managing personal expenses.
 ### 03. Inventory & Sales Management System
 
 [![Inventory System](https://img.shields.io/badge/GitHub-Inventory_&_Sales-181717?style=for-the-badge&logo=github)](https://github.com/sammyn7m-bit/django-inventory-sales-system)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://django-inventory-sales-system.onrender.com/products/1/)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://django-inventory-sales-system-8lkt.onrender.com)
 
 A Django application for managing products, suppliers, customers, sales, and stock movements.
 

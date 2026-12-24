@@ -61,15 +61,27 @@ I enjoy solving real-world engineering problems — from authentication and acce
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=sammyn7m-bit&show_icons=true&theme=dark&hide_border=false&count_private=true&include_all_commits=true" alt="GitHub statistics" />
+  <img
+    width="100%"
+    src="https://github-stats-extended.vercel.app/api?username=sammyn7m-bit&show_icons=true&theme=dark&hide_border=false"
+    alt="GitHub Statistics"
+  />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com?user=sammyn7m-bit&theme=dark&hide_border=false" alt="GitHub contribution streak" />
+  <img
+    width="100%"
+    src="https://streak-stats.demolab.com?user=sammyn7m-bit&theme=dark&hide_border=false"
+    alt="GitHub Contribution Streak"
+  />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sammyn7m-bit&layout=compact&theme=dark&hide_border=false" alt="Most used programming languages" />
+  <img
+    width="100%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sammyn7m-bit&layout=compact&theme=dark&hide_border=false"
+    alt="Most Used Languages"
+  />
 </p>
 
 ## 🚀 Featured Projects
